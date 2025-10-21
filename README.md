@@ -39,7 +39,7 @@ MIT License – see LICENSE
 Author
 Name: Nuthakki Chaitanya
 Contact: GitHub Profile
-Email: your.email@example.com
+Email: marteen837@example.com
 
 Support
 Contributions, feedback, and feature requests are welcome.
